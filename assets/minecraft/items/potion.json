@@ -453,6 +453,24 @@
           "type": "minecraft:model",
           "model": "minecraft:item/potions/wind_charged"
         }
+      },
+      {
+        "when": [
+          { "potion":"minecraft:freezing"}
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/potions/freezing"
+        }
+      },
+      {
+        "when": [
+          { "potion":"minecraft:long_freezing"}
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/potions/freezing_long"
+        }
       }
 
 
